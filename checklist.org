@@ -6,6 +6,7 @@
 
 * Things to revisit
 ** General
+- [ ] P2-introduced scanno: ~centipede[s]~ for ~cirripede[s]~
 ** Text only
 ** HTML only
 * Transcriber Notes
@@ -14,6 +15,7 @@
 ** Proofer notes
 ** Smooth reader notes
 ** Forum notes
+- "Just found 2 stealthos introduced by P2: centipede[s] for cirripede[s]. PP may want to double-check any centipedes that sneak through."
 ** Project comments
 #+BEGIN_SRC markdown
 The original images are from [TIA](https://archive.org/details/dogmaofevolution00more/page/n7/mode/2up).
@@ -32,11 +34,11 @@ cd ~/dp/util
 . venv/bin/activate
 ./make_project.py
 #+END_SRC
-- [ ] Read the [[https://www.pgdp.net/c/project.php?id=projectID603daaa865a9f#project-comments][project comments]]
-- [ ] Subscribe to the [[https://www.pgdp.net/phpBB3/viewtopic.php?t=81978][forum topic]] and read all posts
-- [ ] Open ~dogma-utf8.txt~ in Guiguts
-- [ ] Set document language (probably ~en~)
-- [ ] ~File → Project → Configure Page Labels...~. Check for roman numerals and unnumbered pages. Go to end of book to check page numbers line up.
+- [X] Read the [[https://www.pgdp.net/c/project.php?id=projectID603daaa865a9f#project-comments][project comments]]
+- [X] Subscribe to the [[https://www.pgdp.net/phpBB3/viewtopic.php?t=81978][forum topic]] and read all posts
+- [X] Open ~dogma-utf8.txt~ in Guiguts
+- [X] Set document language (probably ~en~)
+- [X] ~File → Project → Configure Page Labels...~. Check for roman numerals and unnumbered pages. Go to end of book to check page numbers line up.
 *** Sequential Inspection of Text
 - [ ] Turn on ~Auto Img~
 - [ ] Check for chapter/section spacing (2,4). Regex: ~(^$\n^$\n^$\n^$\n|^$\n^$\n)~ and use "Highlight All".
