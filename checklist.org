@@ -7,8 +7,30 @@
 * Things to revisit
 ** General
 - [ ] P2-introduced scanno: ~centipede[s]~ for ~cirripede[s]~
+- [ ] 005: right-aligned signature block
 ** Text only
+- [ ] 007: ToC
+- [ ] 056: poetry
+- [ ] 170: table with spanning braces
+- [ ] 337: poetry?
 ** HTML only
+- [ ] 005: (2x) noindent paragraphs
+- [ ] 005: left-aligned no-indent sign-off after right-align
+- [ ] 007: ToC
+- [ ] 009: drop-cap + smcap
+- [ ] 043: drop-cap + smcap
+- [ ] 056: poetry
+- [ ] 083: drop-cap + smcap
+- [ ] 125: drop-cap + smcap
+- [ ] 170: table with spanning braces
+- [ ] 171: drop-cap + smcap
+- [ ] 193: drop-cap + smcap
+- [ ] 249: drop-cap + smcap
+- [ ] 279-80: French
+- [ ] 303: Latin
+- [ ] 306: drop-cap + smcap
+- [ ] 337: poetry?
+- [ ] 354: drop-cap + smcap
 * Transcriber Notes
 * Notes
 ** General notes
@@ -40,7 +62,7 @@ cd ~/dp/util
 - [X] Set document language (probably ~en~)
 - [X] ~File → Project → Configure Page Labels...~. Check for roman numerals and unnumbered pages. Go to end of book to check page numbers line up.
 *** Sequential Inspection of Text
-- [ ] Turn on ~Auto Img~
+- [X] Turn on ~Auto Img~
 - [ ] Check for chapter/section spacing (2,4). Regex: ~(^$\n^$\n^$\n^$\n|^$\n^$\n)~ and use "Highlight All".
 - [ ] If languages other than main language are noticed, add them to Lang setting (e.g. ~en+fr~)
 Check for:
