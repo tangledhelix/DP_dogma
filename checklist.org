@@ -63,8 +63,8 @@ cd ~/dp/util
 - [X] ~File → Project → Configure Page Labels...~. Check for roman numerals and unnumbered pages. Go to end of book to check page numbers line up.
 *** Sequential Inspection of Text
 - [X] Turn on ~Auto Img~
-- [ ] Check for chapter/section spacing (2,4). Regex: ~(^$\n^$\n^$\n^$\n|^$\n^$\n)~ and use "Highlight All".
-- [ ] If languages other than main language are noticed, add them to Lang setting (e.g. ~en+fr~)
+- [X] Check for chapter/section spacing (2,4). Regex: ~(^$\n^$\n^$\n^$\n|^$\n^$\n)~ and use "Highlight All".
+- [X] If languages other than main language are noticed, add them to Lang setting (e.g. ~en+fr~)
 Check for:
 - Proper spacing for chapters and paragraphs
   - Before chapter start: 4 blank lines
@@ -83,11 +83,11 @@ Check for:
 - Note any illustrations in a list for later handling
 - Anything else that sticks out.
 *** Basic Fixup
-- [ ] If project has Greek charset enabled, regex search ~\p{Greek}~ to look for Greek characters where they shouldn't be.
-- [ ] Look for missed diacritical markup. Use Regex Library file ~diacritical_marks.json~.
+- [X] If project has Greek charset enabled, regex search ~\p{Greek}~ to look for Greek characters where they shouldn't be.
+- [X] Look for missed diacritical markup. Use Regex Library file ~diacritical_marks.json~.
   - If anything was found, run ~Tools → Unicode → Normalize Selected Characters~.
-- [ ] Use ~Tools → Basic Fixup~.
-- [ ] Remove any remaining ~[Blank Page]~ lines
+- [X] Use ~Tools → Basic Fixup~.
+- [X] Remove any remaining ~[Blank Page]~ lines
 *** Errata
 - [ ] If original book had errata, apply it and note in TN
 *** Fix Block Markups and Proofer Notes
