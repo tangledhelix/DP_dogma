@@ -1588,11 +1588,11 @@ well-ordered progression in the creation from lower
 to higher forms. Certainly Empedocles would not
 have objected to these lines:
 
-/*
+/p
 The grassy clods now calved; now half appeared
 The tawny lion, pawing to get free
 His hinder parts.
-*/
+p/
 
 If evolutionists must find a corner-stone in Greek
 philosophy for their doctrine, they should give this
@@ -5138,7 +5138,7 @@ represent the future form of man.
 
 GEOLOGICAL TABLE
 
-/*
+/x
            {Present
            {Pleistocene
 <i>Cenozoic</i>   {Pliocene
@@ -5162,7 +5162,7 @@ GEOLOGICAL TABLE
 <i>Proterozoic</i>
 
 <i>Archaeozoic</i>
-*/
+x/
 
 
 
@@ -10297,9 +10297,9 @@ World,
 
 [Footnote 175: <i>First Principles</i>, p. 517.]
 
-/*
+/p
 When the kindly earth shall slumber, lapt in universal law,
-*/
+p/
 
 and when the desires of each individual shall be in
 proximate equilibrium with the means of satisfying
