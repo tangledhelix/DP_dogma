@@ -2,26 +2,26 @@
 
 
 
-/*
+/x
 THE DOGMA OF
 EVOLUTION
-*/
+x/
 
 
 
 
-/*
+/x
 <sc>London: Humphrey Milford</sc>
 
 <i>Oxford University Press</i>
-*/
+x/
 
 [Illustration]
 
 
 
 
-/*
+/x
 THE
 
 Dogma of Evolution
@@ -44,12 +44,12 @@ PRINCETON
 <i>PRINCETON UNIVERSITY PRESS</i>
 
 1925
-*/
+x/
 
 
 
 
-/*
+/x
 COPYRIGHT, 1925
 Princeton University Press
 Second Printing, September 1925
@@ -57,7 +57,7 @@ Second Printing, September 1925
 
 <i>Executed at The Princeton University Press, Princeton New Jersey</i>
 <i>The United States of America</i>
-*/
+x/
 
 
 
@@ -67,9 +67,9 @@ DEDICATION
 <i>To</i> <sc>Mr. and Mrs. Charles Phelps Taft</sc>
 
 
-/*
+/x
 My dear Mr. and Mrs. Taft:
-*/
+x/
 
 <i>In earlier times, which we so complacently call the
 Dark Ages, those who wished to obtain an insight into
@@ -93,13 +93,13 @@ would wish to offer this book to you who have for so
 many years given me such abundant proofs of friendship
 in its rarest form.</i>
 
-/*
+/x
 <i>Affectionately yours</i>,
 <sc>Louis Trenchard More</sc>
 
 <i>Cincinnati
 December, 1924</i>
-*/
+x/
 
 
 
@@ -107,13 +107,13 @@ December, 1924</i>
 CONTENTS
 
 
-/*
+/x
 I. Introduction: Evolution as Science
 and Faith      1
 
-II. The Greek Attitude towards Science      35
+II. The Greek Attitude Towards Science      35
 
-III. The Mediaeval Attitude towards Science      75
+III. The Mediaeval Attitude Towards Science      75
 
 IV. Palaeontology and Geology: The
 Positive Evidence for Evolution      117
@@ -127,7 +127,7 @@ VII. Life as Mechanism      241
 VIII. Evolution and Society      298
 
 IX. Evolution and Religion      346
-*/
+x/
 
 
 
