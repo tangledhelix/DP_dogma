@@ -1,6 +1,6 @@
 {
-  "md5checksum": "9518da5fc6a3e7cdd5cdc5acefb479b5",
-  "insertpos": "10302.1",
+  "md5checksum": "b4946564ec3bc92619f43744c0d34970",
+  "insertpos": "5609.34",
   "insertpospeer": "5129.0",
   "pagedetails": {
     "001": {
@@ -2376,10 +2376,13 @@
   },
   "imagedir": "/Users/dan/dp/pp/dogma/pngs",
   "projectid": "projectID603daaa865a9f",
-  "languages": "en+fr",
+  "languages": "en+fr+la+de+it",
   "charsuites": {
     "Basic Latin": true
   },
-  "bookmarks": {},
+  "bookmarks": {
+    "Bookmark1": "1.0",
+    "Bookmark2": "1.0"
+  },
   "imagerotate": {}
 }

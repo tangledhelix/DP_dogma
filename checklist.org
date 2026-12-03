@@ -7,6 +7,7 @@
 * Things to revisit
 ** General
 - [ ] P2-introduced scanno: ~centipede[s]~ for ~cirripede[s]~
+  - (initial survey suggests none of these remain...)
 - [ ] 005: right-aligned signature block
 ** Text only
 - [ ] 007: ToC
@@ -19,20 +20,29 @@
 - [ ] 005: 1st word of para is smcap within italic block
 - [ ] 005: left-aligned no-indent sign-off after right-align
 - [ ] 007: ToC
-- [ ] 009: drop-cap + smcap
-- [ ] 043: drop-cap + smcap
-- [ ] 056: poetry
-- [ ] 083: drop-cap + smcap
-- [ ] 125: drop-cap + smcap
 - [ ] 170: table with spanning braces
-- [ ] 171: drop-cap + smcap
-- [ ] 193: drop-cap + smcap
-- [ ] 249: drop-cap + smcap
+*** Languages
+- [ ] 088 (n.): Latin?
+- [ ] 108: Italian?
+- [ ] 140: Latin
+- [ ] 188 (n.): French
+- [ ] 255 (n.): German
 - [ ] 279-80: French
+- [ ] 282 (n.): Latinized Greek
 - [ ] 303: Latin
-- [ ] 306: drop-cap + smcap
-- [ ] 337: poetry?
-- [ ] 354: drop-cap + smcap
+*** Poetry
+- [ ] 056
+- [ ] 337
+*** Drop cap + smallcap
+- [ ] 009
+- [ ] 043
+- [ ] 083
+- [ ] 125
+- [ ] 171
+- [ ] 193
+- [ ] 249
+- [ ] 306
+- [ ] 354
 * Transcriber Notes
 #+BEGIN_SRC
 [**fix ref] p. 180 (n.): changed “developpement” to “développement” (Le développement des organes et leur force d'action)
@@ -147,19 +157,19 @@ Instructions for ~/* */~ and ~/# #/~ blocks:
 *** Add Noted Rewrap Markers
 - [X] If the to-do list has any notes about adding [[https://www.pgdp.net/wiki/PPTools/Guiguts/Guiguts_Manual/Tools_Menu#Rewrap_Markers][rewrap markers]] (such as indexes or poetry), make those changes.
 *** Apply Word-Frequency Checks
-- [ ] Open ~Tools → Word Frequency~. Click on an entry to jump to it.
-- [ ] Choose ~Freq~ and ~All Words~. List is now sorted by word frequency; scroll to the end and skim up the list of words that only appear 1 time looking for oddities and obvious misspellings.
-- [ ] Click ~Character Cnts~.
+- [X] Open ~Tools → Word Frequency~. Click on an entry to jump to it.
+- [X] Choose ~Freq~ and ~All Words~. List is now sorted by word frequency; scroll to the end and skim up the list of words that only appear 1 time looking for oddities and obvious misspellings.
+- [X] Click ~Character Cnts~.
   - Note characters that appear only once, check usage.
   - Check for equal counts of left & right parens and brackets.
-- [ ] Click ~Emdashes~. This shows words with emdashes in them as well as similar words without emdashes (aka: suspects) marked with ~****~. Check suspects against the text and page images. Preserve author's intent even when inconsistent.
-- [ ] Click ~Hyphens~. Same as Emdashes above but for Hyphens.
-- [ ] Click ~Alpha/num~. Scan list for ~one/ell~ and ~oh/zero~ errors.
-- [ ] Click ~ALL CAPITALS~. Scan list looking for oddities.
-- [ ] Click ~MiXeD CasE~. Scan list looking for letters such as o that sometimes OCR wrongly as uppercase. ~Oh/zero~ errors can show up here, too.
-- [ ] Click ~Diacritics/æ/œ~. Scan list looking for mistakes, inconsistent usages.
-- [ ] Click ~Ital/Bold/SC~. Scan list for incorrect or inconsistent use of italics, bold face, and small caps.
-- [ ] Click ~Ligatures~. Scan list for [[https://www.pgdp.net/wiki/Æ_and_œ_ligatures][incorrect or inconsistent use]] of ~ae~ and ~oe~ ligatures.
+- [X] Click ~Emdashes~. This shows words with emdashes in them as well as similar words without emdashes (aka: suspects) marked with ~****~. Check suspects against the text and page images. Preserve author's intent even when inconsistent.
+- [X] Click ~Hyphens~. Same as Emdashes above but for Hyphens.
+- [X] Click ~Alpha/num~. Scan list for ~one/ell~ and ~oh/zero~ errors.
+- [X] Click ~ALL CAPITALS~. Scan list looking for oddities.
+- [X] Click ~MiXeD CasE~. Scan list looking for letters such as o that sometimes OCR wrongly as uppercase. ~Oh/zero~ errors can show up here, too.
+- [X] Click ~Diacritics/æ/œ~. Scan list looking for mistakes, inconsistent usages.
+- [X] Click ~Ital/Bold/SC~. Scan list for incorrect or inconsistent use of italics, bold face, and small caps.
+- [X] Click ~Ligatures~. Scan list for [[https://www.pgdp.net/wiki/Æ_and_œ_ligatures][incorrect or inconsistent use]] of ~ae~ and ~oe~ ligatures.
 #+BEGIN_SRC text
 æ Æ    <Opt> '    /ai/ to rhyme with “eye”.
 œ Œ    <Opt> q    /ɔɪ/ to rhyme with “oi” in “foil”
