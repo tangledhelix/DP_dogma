@@ -5024,32 +5024,32 @@ which stretch back into the unconscious abyss of
 time, nor give us any clue to the picture which will
 represent the future form of man.
 
-GEOLOGICAL TABLE
+                GEOLOGICAL TABLE
 
 /x
-           {Present
-           {Pleistocene
-_Cenozoic_   {Pliocene
-           {Miocene
-           {Oligocene
-           {Eocene
+                { Present
+                { Pleistocene
+     _Cenozoic_ { Pliocene
+                { Miocene
+                { Oligocene
+                { Eocene
 
-           {Upper Cretaceous
-_Mesozoic_   {Lower Cretaceous
-           {Jurassic
-           {Triassic
+                { Upper Cretaceous
+     _Mesozoic_ { Lower Cretaceous
+                { Jurassic
+                { Triassic
 
-           {Permian
-           {Coal Measures or Carboniferous
-           {Subcarboniferous
-_Palaeozoic_ {Devonian
-           {Silurian
-           {Ordovician
-           {Cambrian
+                { Permian
+                { Coal Measures or Carboniferous
+                { Subcarboniferous
+   _Palaeozoic_ { Devonian
+                { Silurian
+                { Ordovician
+                { Cambrian
 
-_Proterozoic_
+  _Proterozoic_
 
-_Archaeozoic_
+  _Archaeozoic_
 x/
 
 FOOTNOTES:
