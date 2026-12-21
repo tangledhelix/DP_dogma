@@ -46,7 +46,7 @@
 - [ ] 354
 * Transcriber Notes
 #+BEGIN_SRC
-[**fix ref] p. 180 (n.): changed “developpement” to “développement” (Le développement des organes et leur force d'action)
+[**fix ref] p. 180 (n.): changed “developpement” to “développement” (Le développement des organes et leur force d’action)
 
 p. 325: changed “descipline” to “discipline” (educational discipline as biology or physics)
 #+END_SRC
@@ -275,7 +275,7 @@ p. 123: changed “foo” to “fool” (the fool and his money)
 *** Final review
 - [X] Skim over text file to find any obvious issues
 *** Validation
-- [ ] ~Text → PPtxt~
+- [X] ~Text → PPtxt~
 ** Prepare the HTML Version
 Finally, we create an HTML version of the book.
 - [ ] Open ~dogma.html~ that was saved previously.
