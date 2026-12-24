@@ -8,7 +8,7 @@
 ** General
 - [X] P2-introduced scanno: ~centipede[s]~ for ~cirripede[s]~
   - (initial survey suggests none of these remain...)
-- [ ] 005: right-aligned signature block
+- [X] 005: right-aligned signature block
 ** Text only
 - [X] 007: ToC
 - [X] 056: poetry
@@ -17,11 +17,11 @@
 ** HTML only
 - [ ] Try new "Language Finder" tool, add to checklist if promising
 - [ ] 003: 1 (or 2??) illos. 2nd is asterism-ish but not quite?
-- [ ] 005: (2x) noindent paragraphs
-- [ ] 005: 1st word of para is smcap within italic block
-- [ ] 005: left-aligned no-indent sign-off after right-align
-- [ ] 007: ToC
-- [ ] 170: table with spanning braces
+- [X] 005: (2x) noindent paragraphs
+- [X] 005: 1st word of para is smcap within italic block
+- [X] 005: left-aligned no-indent sign-off after right-align
+- [X] 007: ToC
+- [X] 170: table with spanning braces
 *** Languages
 - [ ] 088 (n.): Latin?
 - [ ] 108: Italian?
@@ -32,18 +32,18 @@
 - [ ] 282 (n.): Latinized Greek
 - [ ] 303: Latin
 *** Poetry
-- [ ] 056
-- [ ] 337
+- [X] 056
+- [X] 337
 *** Drop cap + smallcap
-- [ ] 009
-- [ ] 043
-- [ ] 083
-- [ ] 125
-- [ ] 171
-- [ ] 193
-- [ ] 249
-- [ ] 306
-- [ ] 354
+- [X] 009
+- [X] 043
+- [X] 083
+- [X] 125
+- [X] 171
+- [X] 193
+- [X] 249
+- [X] 306
+- [X] 354
 * Transcriber Notes
 #+BEGIN_SRC
 [**fix ref] p. 180 (n.): changed “developpement” to “développement” (Le développement des organes et leur force d’action)
@@ -303,21 +303,21 @@ References: ([[https://www.pgdp.net/phpBB3/viewtopic.php?p=1347865#p1347865][p13
   - Use the ~Auto-generate HTML~ button.
 - [X] Save the file and open it in a browser.
 - [X] Scroll through looking for systematic errors. (Title pages, tables, etc. will look terrible; no matter). If automatic conversion messed up, start this step over with a reset file.
-- [ ] Page through the book looking for text that was not handled well by automatic HTML generation, in particular:
+- [X] Page through the book looking for text that was not handled well by automatic HTML generation, in particular:
   - [[https://www.pgdp.net/wiki/DP_Official_Documentation:PP_and_PPV/DP_HTML_Best_Practices/Case_Studies/Title_Pages][Title pages]].
   - [[https://www.pgdp.net/wiki/DP_Official_Documentation:PP_and_PPV/DP_HTML_Best_Practices/Case_Studies/Tables][Tables and Tables of Contents]]. The ~Auto Table~ button can help format tables.
     - A book with wide tables that don't render well may benefit from the page numbers moving to the left margin. This is easy to do, just change ~left~ under the ~.pagenum~ class to something like ~2%~ or ~1.5%~. I used ~1.5%~ for ~presidents~.
   - [[https://www.pgdp.net/wiki/Indexes][Indexes]] - can use Guiguts ~/i ... i/~ feature
-    - [ ] Sanity-check index for links, improper line breaks, etc.
-    - [ ] Review index for "see X" entries and link any of those manually
-    - [ ] Add ~<nav data-epub-type="index"> .. </nav>~ around the Index (if there is one)
+    - [X] Sanity-check index for links, improper line breaks, etc.
+    - [X] Review index for "see X" entries and link any of those manually
+    - [X] Add ~<nav data-epub-type="index"> .. </nav>~ around the Index (if there is one)
   - Illustrations.
-- [ ] Use ~HTML → HTML Markup~ to make improvements. Use regex replacements to make systematic changes.
+- [X] Use ~HTML → HTML Markup~ to make improvements. Use regex replacements to make systematic changes.
   - Where you see a problem, make a correction in Guiguts, save the file, and click the "reload" button in the web browser.
-- [ ] Hyperlink page references in text, TOC, and index (discussed [[https://www.pgdp.net/wiki/PPTools/Guiguts/HTML#Hyperlinking_Page_Numbers][here]] and [[https://www.pgdp.net/wiki/Indexes][here]]).
-- [ ] Add ~<nav data-epub-type="toc"> .. </nav>~ around the Table of Contents
-- [ ] Remove the [[https://www.pgdp.net/wiki/PPTools/Guiguts/Guiguts_Manual/HTML_Menu#Generated_TOC][Generated TOC]] if it is not needed.
-- [ ] Add ~<nav data-epub-type="loi"> .. </nav>~ around the List of Illustrations (if there is one).
+- [X] Hyperlink page references in text, TOC, and index (discussed [[https://www.pgdp.net/wiki/PPTools/Guiguts/HTML#Hyperlinking_Page_Numbers][here]] and [[https://www.pgdp.net/wiki/Indexes][here]]).
+- [X] Add ~<nav data-epub-type="toc"> .. </nav>~ around the Table of Contents
+- [X] Remove the [[https://www.pgdp.net/wiki/PPTools/Guiguts/Guiguts_Manual/HTML_Menu#Generated_TOC][Generated TOC]] if it is not needed.
+- [X] Add ~<nav data-epub-type="loi"> .. </nav>~ around the List of Illustrations (if there is one).
 - [ ] Semantic fixup
   - Use the Regex Library tool and ~semantic_fixup.json~.
   - Note: ~lang="xx"~ can be used on *any* HTML tag including ~cite~, ~em~, ...
