@@ -4164,8 +4164,8 @@ at least the mediaeval age of spiritism was at an end.</p>
 </h3>
 
 <div class="footnote" id="Footnote_42_42" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_42_42" class="label" role="doc-backlink">[42]</a> Augustine, <cite lang="la">Soliloquia</cite>,
-I, 2, n (7). “Deum et animam scire cupio.
-Nihilne plus? Nihil omnino.”</p></div>
+I, 2, n (7). <span lang="la">“Deum et animam scire cupio.
+Nihilne plus? Nihil omnino.”</span></p></div>
 
 <div class="footnote" id="Footnote_43_43" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_43_43" class="label" role="doc-backlink">[43]</a> Lasswitz, <cite lang="de">Geschichte der Atomistik</cite>,
 vol. I, p. 13: “They were convinced
@@ -6468,19 +6468,19 @@ vol. I, p. 235 [p. 113]. Lamarck later, in his
 and made them rather more explicit. In this later form they are as
 follows:</p>
 
-<p>Première loi.—La vie, per ses propres forces, tend continuellement
+<p lang="fr">Première loi.—La vie, per ses propres forces, tend continuellement
 à accroître le volume de tout corps qui la possède, et à étendre
 les dimensions de ses parties, jusqu’à un terme qu’elle amène elle-même.</p>
 
-<p>Deuxième loi.—La production d’un nouvel organe dans un corps
+<p lang="fr">Deuxième loi.—La production d’un nouvel organe dans un corps
 animal résulte d’un nouveau besoin survenue qui continue de se
 faire sentir, et d’un nouveau mouvement que ce besoin fait naître et
 entretient.</p>
 
-<p>Troisième loi.—Le développement des organes et leur force d’action
+<p lang="fr">Troisième loi.—Le développement des organes et leur force d’action
 sont constamment en raison de l’emploi de ces organes.</p>
 
-<p>Quatrième loi.—Tout ce qui a été acquis, tracé ou changé dans
+<p lang="fr">Quatrième loi.—Tout ce qui a été acquis, tracé ou changé dans
 l’organisation des individus, pendant le cours de leur vie, est conservé
 par la génération et transmis aux nouveaux individus qui
 proviennent de ceux qui ont éprouvé ces changements.</p></div>
@@ -9164,7 +9164,7 @@ of the Aristotelian Society with respect. It is a
 relief to turn from this phantasmagoria of a disordered
 imagination to the simple faith of a man of pre-eminent
 scientific achievement. Pasteur wrote to
-Sainte-Beuve: “Je m’abandonne, par exemple, à celle
+Sainte-Beuve: <span lang="fr">“Je m’abandonne, par exemple, à celle
 <span class="pagenum" id="Page_272" role="doc-pagebreak">272</span>qu’inspirent ces sentiments si naturellement éternels
 que l’on éprouve au chevet de l’enfant dont on voit
 s’échapper le dernier souffle. A ce moment suprême, il
@@ -9172,7 +9172,7 @@ y a quelque chose au fond de l’âme qui nous dit que
 le monde pourrait bien ne pas être un pur ensemble
 de phénomènes propres à un équilibre mécanique sorti
 de chaos des éléments par le simple effet du jeu
-graduel des forces de la matière.”</p>
+graduel des forces de la matière.”</span></p>
 
 <p>The biologist has put an equally heavy burden on
 chemistry for, by the very nature of his methods, the
@@ -11546,21 +11546,21 @@ first the question whether life is a function of matter and
 motion. It would not be rash to say that no physicist could ever
 agree that it in any sense can be coordinated to any known laws
 or phenomena of physics. A fundamental law of physics is that
-<i>matter is always definite, is always coherent, and is always heterogeneous</i>.
+<em>matter is always definite, is always coherent, and is always heterogeneous</em>.
 If Spencer’s statement about motion means anything it is
 an erroneous reference to Lord Kelvin’s law of the dissipation of
 energy.</p></div>
 
-<div class="footnote" id="Footnote_179_179" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_179_179" class="label" role="doc-backlink">[179]</a> <i>Cosmic Philosophy</i>,
+<div class="footnote" id="Footnote_179_179" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_179_179" class="label" role="doc-backlink">[179]</a> <cite>Cosmic Philosophy</cite>,
 vol. III, p. 348.</p></div>
 
-<div class="footnote" id="Footnote_180_180" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_180_180" class="label" role="doc-backlink">[180]</a> <i>History of Creation</i>,
+<div class="footnote" id="Footnote_180_180" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_180_180" class="label" role="doc-backlink">[180]</a> <cite>History of Creation</cite>,
 vol. I, pp. 17–24.</p></div>
 
 <div class="footnote" id="Footnote_181_181" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_181_181" class="label" role="doc-backlink">[181]</a> <i>Ibid.</i>,
 vol. I, p. 19.</p></div>
 
-<div class="footnote" id="Footnote_182_182" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_182_182" class="label" role="doc-backlink">[182]</a> <i>Autobiography</i>,
+<div class="footnote" id="Footnote_182_182" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_182_182" class="label" role="doc-backlink">[182]</a> <cite>Autobiography</cite>,
 vol. I, p. 484.</p></div>
 
 </section>
@@ -11650,7 +11650,7 @@ only: “The notion of a deity who is pleased
 with the singing of his praises, and angry with the infinitesimal
 beings he has made when they fail to tell
 him perpetually of his greatness.”&#x2060;<a id="FNanchor_183_183" href="#Footnote_183_183" class="fnanchor" role="doc-noteref" data-epub-type="noteref">[183]</a> How can there be
-peace, except the peace of exhaustion or the <i>pax Romana</i>,
+peace, except the peace of exhaustion or the <i lang="la">pax Romana</i>,
 between such an attitude and that of St.
 Thomas Aquinas who declared the acquisition of
 knowledge to be a sin except in so far as it displayed
@@ -11703,7 +11703,7 @@ They fall under one kind of dominance after
 another.”&#x2060;<a id="FNanchor_185_185" href="#Footnote_185_185" class="fnanchor" role="doc-noteref" data-epub-type="noteref">[185]</a>&#x2060;</p>
 
 <p>When the Evolutionists discuss the qualities of
-science and its cultivation, they do so <i>con amore</i>. It is
+science and its cultivation, they do so <i lang="it">con amore</i>. It is
 easy to prove this by passages from any of their writings.
 They define science as an organized body of
 facts and of laws and ignore the vast body of hypothesis
@@ -11871,9 +11871,9 @@ Thus the sciences of physics, biology, and psychology
 within restricted periods of time. Again, as another
 example, if a man is standing still, he will remain in
 that position forever according to the laws of physics
-unless he be constrained to move by some <i>external</i>
+unless he be constrained to move by some <em>external</em>
 force. But, it is common experience, that the man
-may, by thought, <i>will</i> to bend his knees; his muscles
+may, by thought, <em>will</em> to bend his knees; his muscles
 contract, and he moves. The physicist can find no external
 cause for this motion and it is, so far as he is
 concerned, a miracle, transcending the laws of physics.
@@ -11926,7 +11926,7 @@ the laws. The service which science has rendered to
 religion is to show that the less religion depends on
 material phenomena and on material laws for its support
 the purer and nobler it becomes, and less subject
-to an <i>idolatry</i> of the miraculous.</p>
+to an <em>idolatry</em> of the miraculous.</p>
 
 <p><span class="pagenum" id="Page_358" role="doc-pagebreak">358</span></p>
 
@@ -11938,7 +11938,7 @@ laws which apply to a vast number of other organic
 bodies; but he possesses a third nature, self-consciousness
 which he has found nowhere else in the universe.
 By self-consciousness, I mean the actions which we
-class as moral. We are convinced that <i>our</i> actions
+class as moral. We are convinced that <em>our</em> actions
 alone can be judged by the attributes of good or evil.
 Many attempts have been made to prove that we are
 constrained by law, that our acts and thoughts are as
@@ -12724,7 +12724,7 @@ their fundamental commandments were few in number
 and simple in precept. And they had this most
 essential quality in common; they were almost exclusively
 <span class="pagenum" id="Page_384" role="doc-pagebreak">384</span>commands not of what may be done but of
-what may <i>not</i> be done; they were, in psychological
+what may <em>not</em> be done; they were, in psychological
 terms, inhibitions. These canons of religious conduct
 were based on the assumption that moral facts and
 laws are even more certain and unchangeable than
@@ -12843,22 +12843,22 @@ or electrical substances.</p>
   FOOTNOTES
 </h3>
 
-<div class="footnote" id="Footnote_183_183" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_183_183" class="label" role="doc-backlink">[183]</a> <i>Autobiography</i>,
+<div class="footnote" id="Footnote_183_183" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_183_183" class="label" role="doc-backlink">[183]</a> <cite>Autobiography</cite>,
 vol. I, p. 171.</p></div>
 
-<div class="footnote" id="Footnote_184_184" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_184_184" class="label" role="doc-backlink">[184]</a> <i>First Principles</i>,
+<div class="footnote" id="Footnote_184_184" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_184_184" class="label" role="doc-backlink">[184]</a> <cite>First Principles</cite>,
 p. 20.</p></div>
 
-<div class="footnote" id="Footnote_185_185" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_185_185" class="label" role="doc-backlink">[185]</a> <i>Autobiography</i>,
+<div class="footnote" id="Footnote_185_185" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_185_185" class="label" role="doc-backlink">[185]</a> <cite>Autobiography</cite>,
 vol. II, p. 434.</p></div>
 
-<div class="footnote" id="Footnote_186_186" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_186_186" class="label" role="doc-backlink">[186]</a> <i>First Principles</i>,
+<div class="footnote" id="Footnote_186_186" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_186_186" class="label" role="doc-backlink">[186]</a> <cite>First Principles</cite>,
 p. 16.</p></div>
 
-<div class="footnote" id="Footnote_187_187" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_187_187" class="label" role="doc-backlink">[187]</a> <i>Autobiography</i>,
+<div class="footnote" id="Footnote_187_187" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_187_187" class="label" role="doc-backlink">[187]</a> <cite>Autobiography</cite>,
 vol. II, p. 273.</p></div>
 
-<div class="footnote" id="Footnote_188_188" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_188_188" class="label" role="doc-backlink">[188]</a> <i>The Villager</i>,
+<div class="footnote" id="Footnote_188_188" role="doc-footnote" data-epub-type="footnote"><p><a href="#FNanchor_188_188" class="label" role="doc-backlink">[188]</a> <cite>The Villager</cite>,
 1923.</p></div>
 
 </section>
