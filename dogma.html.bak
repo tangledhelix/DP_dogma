@@ -390,7 +390,7 @@ p.drop-cap::first-letter {
 /* Illustration classes */
 .illowe3_6250 {width: 1.5em;}
 .illowe5_5625 {width: 1.5em;}
-.illowe3_5000 {width: 1.5em;}
+.illowe3_5000 {width: 1.25em;}
     </style>
 </head>
 <body>
@@ -6488,7 +6488,7 @@ animal résulte d’un nouveau besoin survenue qui continue de se
 faire sentir, et d’un nouveau mouvement que ce besoin fait naître et
 entretient.</p>
 
-<p lang="fr">Troisième loi.—Le développement des organes et leur force d’action
+<p lang="fr">Troisième loi.—<span id="TN1">Le développement des organes et leur force d’action</span>
 sont constamment en raison de l’emploi de ces organes.</p>
 
 <p lang="fr">Quatrième loi.—Tout ce qui a été acquis, tracé ou changé dans
@@ -10881,8 +10881,8 @@ and unavoidable prerequisite to their real business of
 life. Imagine Huxley’s disgust if he had realized that
 our scientific educators would cite him as a proof that
 the study of hat-making and manual training was as
-effective for an educational discipline as biology or
-physics.</p>
+effective for an <span id="TN2">educational discipline as biology or
+physics.</span></p>
 
 <p><span class="pagenum" id="Page_326" role="doc-pagebreak">326</span></p>
 
@@ -12873,5 +12873,26 @@ vol. II, p. 273.</p></div>
 1923.</p></div>
 
 </section>
+
+<section class="transnote">
+<h2 class="nobreak">Transcriber’s Note</h2>
+
+<p>
+Some inconsistencies in spelling, hyphenation, and punctuation have been
+retained.
+</p>
+
+<ul>
+<li>
+Footnote 89: changed “developpement” to “développement” (<a href="#TN1">Le développement des organes et leur force d’action</a>)
+</li>
+
+<li>
+p. 325: changed “descipline” to “discipline” (<a href="#TN2">educational discipline as biology or physics</a>)
+</li>
+
+</ul>
+</section>
+
 </body>
 </html>

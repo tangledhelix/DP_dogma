@@ -15,7 +15,6 @@
 - [X] 170: table with spanning braces
 - [X] 337: poetry?
 ** HTML only
-- [ ] Try new "Language Finder" tool, add to checklist if promising
 - [X] use supplied cover image
 - [X] 002: small illo
 - [X] 003: 1 (or 2??) illos. 2nd is asterism-ish but not quite?
@@ -417,9 +416,9 @@ For each image:
 - [X] If any images were modified substantially (including removing a library sticker or stamp), add a TN. Place the new image in the public domain in the TN. This is a PG requirement.
 - [X] If fabricating your own cover, add the TN as noted in [[https://www.pgdp.net/wiki/DP_Official_Documentation:PP_and_PPV/Easy_Epub/Cover][Easy_Epub/Cover]].
 *** Check "things to revisit"
-- [ ] Check revisit list for anything left for the HTML version
+- [X] Check revisit list for anything left for the HTML version
 *** Add TN
-- [ ] Add transcriber's notes, example follows.
+- [X] Add transcriber's notes, example follows.
 #+BEGIN_SRC html
 <section class="transnote">
 <h2 class="nobreak">Transcriber’s Note</h2>
@@ -444,7 +443,7 @@ p. 123: changed “foo” to “fool”
 </ul>
 #+END_SRC
 
-- [ ] Make sure the TN has no straight-quotes ~'"~ and instead uses curly quotes ~“”‘’~
+- [X] Make sure the TN has no straight-quotes ~'"~ and instead uses curly quotes ~“”‘’~
 *** Validate HTML and CSS
 Perform these validation steps before submitting your book. Validation is also helpful while customizing the HTML and CSS above.
 - [ ] Use ~HTML → HTML5 Validator~. Fix any reported problems.
