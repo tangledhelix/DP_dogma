@@ -412,9 +412,9 @@ EVOLUTION
 <i>Oxford University Press</i>
 </p>
 
-<p class="center"><figure class="figcenter illowe3_6250" id="i_002">
+<figure class="figcenter illowe3_6250" id="i_002">
   <img src="images/i_002.jpg" alt="" data-role="presentation">
-</figure></p>
+</figure>
 
 <hr class="chap x-ebookmaker-drop" aria-hidden="true">
 <p class="page-break"><span class="pagenum" id="Page_iii" role="doc-pagebreak">iii</span></p>
@@ -432,9 +432,9 @@ Professor of Physics, University of Cincinnati<br>
 Author of “The Limitations of Science”
 </p>
 
-<p class="center p2"><figure class="figcenter illowe5_5625" id="i_003a">
+<figure class="p2 figcenter illowe5_5625" id="i_003a">
   <img src="images/i_003a.jpg" alt="" data-role="presentation">
-</figure></p>
+</figure>
 
 <p class="center p2 tp-sm">
 LOUIS CLARK VANUXEM FOUNDATION<br>
@@ -442,9 +442,9 @@ LECTURES DELIVERED AT PRINCETON UNIVERSITY<br>
 JANUARY, 1925
 </p>
 
-<p class="center"><figure class="figcenter illowe3_5000" id="i_003b">
+<figure class="figcenter illowe3_5000" id="i_003b">
   <img src="images/i_003b.jpg" alt="" data-role="presentation">
-</figure></p>
+</figure>
 
 <p class="center tp-lg p2">
 PRINCETON<br>
@@ -553,7 +553,7 @@ and Faith</a>
   </li>
   <li class="autoflex-entry">
     <span class="toc-num">IV.</span>
-    <a class="toc-title" href="#CHAPTER_FOUR">Palaeontology and Geology: The Positive Evidence for Evolution</i></a>
+    <a class="toc-title" href="#CHAPTER_FOUR">Palaeontology and Geology: The Positive Evidence for Evolution</a>
     <span class="toc-page">117</span>
   </li>
   <li class="autoflex-entry">
@@ -5598,7 +5598,6 @@ represent the future form of man.</p>
 <tr><td>Miocene</td></tr>
 <tr><td>Oligocene</td></tr>
 <tr><td>Eocene</td></tr>
-</tr>
 
 <tr>
   <td rowspan="4"><i>Mesozoic</i></td>
