@@ -386,6 +386,11 @@ p.drop-cap::first-letter {
 /* Poetry indents */
 .poetry .indent0 {text-indent: -3.0em;}
 
+
+/* Illustration classes */
+.illowe3_6250 {width: 1.5em;}
+.illowe5_5625 {width: 1.5em;}
+.illowe3_5000 {width: 1.5em;}
     </style>
 </head>
 <body>
@@ -407,7 +412,9 @@ EVOLUTION
 <i>Oxford University Press</i>
 </p>
 
-<p class="center">[Illustration]</p>
+<p class="center"><figure class="figcenter illowe3_6250" id="i_002">
+  <img src="images/i_002.jpg" alt="" data-role="presentation">
+</figure></p>
 
 <hr class="chap x-ebookmaker-drop" aria-hidden="true">
 <p class="page-break"><span class="pagenum" id="Page_iii" role="doc-pagebreak">iii</span></p>
@@ -425,7 +432,9 @@ Professor of Physics, University of Cincinnati<br>
 Author of “The Limitations of Science”
 </p>
 
-<p class="center p2">[Illustration]</p>
+<p class="center p2"><figure class="figcenter illowe5_5625" id="i_003a">
+  <img src="images/i_003a.jpg" alt="" data-role="presentation">
+</figure></p>
 
 <p class="center p2 tp-sm">
 LOUIS CLARK VANUXEM FOUNDATION<br>
@@ -433,7 +442,9 @@ LECTURES DELIVERED AT PRINCETON UNIVERSITY<br>
 JANUARY, 1925
 </p>
 
-<p class="center">[Illustration]</p>
+<p class="center"><figure class="figcenter illowe3_5000" id="i_003b">
+  <img src="images/i_003b.jpg" alt="" data-role="presentation">
+</figure></p>
 
 <p class="center tp-lg p2">
 PRINCETON<br>
